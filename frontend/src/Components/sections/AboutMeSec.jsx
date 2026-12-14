@@ -124,9 +124,9 @@ export default function AboutMeSec() {
                 <dt className="text-sm/6 text-gray-600 dark:text-gray-400">
                   Current book I&apos;m reading?
                 </dt>
-                <dd className="order-first text-3xl font-semibold tracking-tight text-gray-900 dark:text-white">
+                <dd className="order-first text-2xl font-semibold tracking-tight text-gray-900 dark:text-white">
                   <span>
-                    The Wheel of Time - Towers of Midnight (Book 13 - Robert
+                    The Wheel of Time - A Memory of Light (Book 14 - Robert
                     Jordan & Brandon Sanderson)
                   </span>
                 </dd>
