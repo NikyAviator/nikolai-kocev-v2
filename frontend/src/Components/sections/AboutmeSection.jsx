@@ -54,7 +54,7 @@ export default function AboutmeSection() {
         {/* Buttons row */}
         <div className="mx-auto mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mx-0 lg:grid-cols-5">
           <a
-            href="/nk-cv-eng.pdf"
+            href="/Nikolai-Kocev-CV-EN.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-contact flex flex-row items-center justify-center gap-2 text-base"
@@ -68,7 +68,7 @@ export default function AboutmeSection() {
           </a>
 
           <a
-            href="/nk-cv-swe.pdf"
+            href="/Nikolai-Kocev-CV-SV.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-contact flex flex-row items-center justify-center gap-2 text-base"
